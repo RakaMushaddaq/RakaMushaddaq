@@ -17,7 +17,7 @@ Automated daily ELT pipeline tracking hourly weather and air quality metrics acr
 
 `Python` · `DuckDB` · `SQL` · `Parquet` · `GitHub Actions` · `Streamlit` · `Open-Meteo API`
 
-### [Proyek-Akhir-BigData](https://github.com/RakaMushaddaq/Proyek-Akhir-BigData)
+### [Proyek-Akhir-Big-Data](https://github.com/RakaMushaddaq/Proyek-Akhir-Big-Data)
 
 End-to-end 8-stage Big Data analytics pipeline combining distributed storage, NoSQL, real-time streaming, and machine learning.
 
